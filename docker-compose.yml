@@ -1,0 +1,6 @@
+services:
+  offen:
+    image: offen/offen:development
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
