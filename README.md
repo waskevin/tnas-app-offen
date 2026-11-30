@@ -1,6 +1,5 @@
 # Offen for TerraMaster TOS
 
-用于 TerraMaster TOS 的容器应用说明与发布准备材料。
 
 ## 应用信息
 
@@ -10,6 +9,8 @@
 
 ## 运行示例
 
+Offen Fair Web Analytics 是自托管、隐私友好的网站分析服务，提供 Web 仪表盘和 SQLite 数据库。官方容器监听 80，NAS 映射端口为 10004；数据库持久化到 `/var/opt/offen`，证书缓存持久化到 `/var/www/.cache`。
+
 ```bash
 docker run -d --name offen --restart unless-stopped -e TZ=Asia/Shanghai offen/offen:development
 ```
@@ -18,6 +19,3 @@ docker run -d --name offen --restart unless-stopped -e TZ=Asia/Shanghai offen/of
 
 ## 状态
 
-- 本地说明材料已准备。
-- TerraMaster 审核：未提交。
-- 本仓库仅用于应用说明与打包准备。
